@@ -15,6 +15,8 @@ Through empirical analysis of over 60 LLMs, MiniLongBench reduces the average ev
 
 ## 🎉 News
 
+2025-07 - We won the <strong style="color:red;">[Outstanding Paper Award](https://arxiv.org/abs/2505.19959)</strong> at ACL 2025🎉🎉🎉🎉🎉!
+
 2025-05 - We released MiniLongBench dataset in [[Baidu Drive]](https://pan.baidu.com/s/1vUq3C5JR3ICo_g8_JXxJ0w?pwd=6erx) [[Google Drive]](https://drive.google.com/drive/folders/1Ps1_VoI1ExI1ZvVbBSCEKBuJGUlTeMmA?usp=sharing) [[Hugging Face]](https://huggingface.co/datasets/linggm/MiniLongBench). 👈🎉Please try it! 
 
 2025-05 - Our paper "MiniLongBench" has been accepted to **ACL'25 main track**! [[Paper]](https://arxiv.org/abs/2505.19959) 👈🎉Please read it! 
